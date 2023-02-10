@@ -15,3 +15,9 @@ Now connect your flash drive to the machine and try to locate it using `lsblk`. 
 You can now cd into /media/usb/ and see the content, when you're done just fire off:
     
     $ sudo umount /dev/sdb /media/usb/
+
+## Formatting a Flash Drive
+
+First of all enter as a `root user` so we can proceed formatting the flash drive by using the command
+
+    # fdisk /dev/sdb
