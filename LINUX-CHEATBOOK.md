@@ -4,7 +4,10 @@ Most of things I need when messing with flash drives
 
 ## Mounting a Flash Drive
 
-We must start by creating the directory where we unmounting the flash drive
+We must start by creating the directory where we are going to mount the flash drive
 
     $ sudo mkdir /media/usb
 
+Now connect your flash drive to the machine and try to locate it using `lsblk`. In my case is `sdb` so we can proceed to mount it.
+
+    $ sudo mount /dev/sdb /media/usb/
