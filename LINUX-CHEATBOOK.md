@@ -21,3 +21,5 @@ You can now cd into /media/usb/ and see the content, when you're done just fire 
 First of all enter as a `root user` so we can proceed formatting the flash drive by using the command
 
     # fdisk /dev/sdb
+
+Next type `d` to delete a partition, type `1` to select the 1st partition then press `enter`. Continue repeating this process until you've deleted every partition left.
