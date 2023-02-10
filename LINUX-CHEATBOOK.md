@@ -30,4 +30,4 @@ And finally we need to create the filesystem by typing
 
     # mkfs.ext4 /dev/sdb
 
-## Burning an ISO into a flash drive
+## Burning an ISO into your flash drive
