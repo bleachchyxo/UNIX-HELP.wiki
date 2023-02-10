@@ -29,3 +29,5 @@ Now we need to create the new partition by typing `n`, then press `enter` 3 time
 And finally we need to create the filesystem by typing
 
     # mkfs.ext4 /dev/sdb
+
+## Burning an ISO into a flash drive
