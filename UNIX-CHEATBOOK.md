@@ -6,4 +6,4 @@ Most of things I need when messing with flash drives
 
 We must start by creating a directory to unmount the flash drive inside.
 
-  $ mkdir /media/usb
+   $ mkdir /media/usb
