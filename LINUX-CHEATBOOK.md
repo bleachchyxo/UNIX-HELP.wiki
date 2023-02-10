@@ -11,3 +11,7 @@ We must start by creating the directory where we are going to mount the flash dr
 Now connect your flash drive to the machine and try to locate it using `lsblk`. In my case is `sdb` so we can proceed to mount it.
 
     $ sudo mount /dev/sdb /media/usb/
+
+You can now cd into /media/usb/ and see the content, when you're done just fire off:
+    
+    $ sudo umount /dev/sdb /media/usb/
