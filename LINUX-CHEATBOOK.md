@@ -6,4 +6,5 @@ Most of things I need when messing with flash drives
 
 We must start by creating the directory where we unmounting the flash drive
 
-    $ mkdir /media/usb
+    $ sudo mkdir /media/usb
+
