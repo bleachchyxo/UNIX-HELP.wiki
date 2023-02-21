@@ -4,6 +4,16 @@ In order to take a look at your machines date and time you must type:
 
     $ date
 
+It must display your machines date:
+
+    Tue 21 Feb 2023 01:14:02 AM CST
+
+In order to set a new time and date we must enter:
+
+    sudo date --set="20230221 21:04"
+
+In this case the date will be set to `21/02/2023` and the time will be `21:04 PM`. Once run it you can verify if the date was set by typing again `date`.
+
 # Flash Drive
 
 Most of things I need when messing with flash drives
