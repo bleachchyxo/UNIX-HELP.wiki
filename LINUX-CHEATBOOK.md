@@ -1,6 +1,8 @@
 # Time and Date
 
+In order to take a look at your machines date and time you must type:
 
+    $ date
 
 # Flash Drive
 
