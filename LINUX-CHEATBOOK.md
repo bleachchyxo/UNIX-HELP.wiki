@@ -17,7 +17,7 @@ In order to set a new time and date we must enter:
 
 In this case the date will be set to `21/02/2023` and the time will be `21:04 PM`. Once run it you can verify if the date was set by typing again `date`.
   
-    date
+    $ date
     Tue 21 Feb 2023 09:04:03 PM CST
 
 
