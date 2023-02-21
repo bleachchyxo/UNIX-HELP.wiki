@@ -1,5 +1,7 @@
 # Time and Date
 
+## Displaying the Date
+
 In order to take a look at your machines date and time you must type:
 
     $ date
@@ -8,6 +10,7 @@ It must display your machines date:
 
     Tue 21 Feb 2023 01:14:02 AM CST
 
+## Setting the Time and Date
 In order to set a new time and date we must enter:
 
     sudo date --set="20230221 21:04"
