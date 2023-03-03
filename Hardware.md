@@ -10,7 +10,7 @@ Now set the new MAC address
 
     ifconfig wlan0 hw ether <new mac-address>
 
-# Flash Drie
+# Flash Drive
 
 Most of things I need when messing with flash drives
 
